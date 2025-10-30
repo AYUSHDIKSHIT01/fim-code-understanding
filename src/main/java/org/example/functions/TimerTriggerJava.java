@@ -8,6 +8,7 @@ import com.microsoft.azure.functions.*;
  * Azure Functions with Timer trigger.
  */
 public class TimerTriggerJava {
+    System.out.print("Hello World");
     /**
      * This function will be invoked periodically according to the specified schedule.
      */
